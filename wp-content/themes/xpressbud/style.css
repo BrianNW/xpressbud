@@ -259,7 +259,7 @@ html.up .reveal:not(.in){transform:translateY(-34px)}
 .shelf-more .btn{--fg:var(--haze)}
 
 /* Quality statement band */
-.quality{position:relative;padding:clamp(6rem,14vw,10rem) 0;overflow:hidden;text-align:center;isolation:isolate}
+.quality{position:relative;padding:clamp(6rem,14vw,10rem) 0;overflow:hidden;text-align:center;isolation:isolate;display:flex;align-items:center;justify-content:center;min-height:62svh}
 .quality-bg{position:absolute;inset:0;z-index:-1;background-position:center;background-size:cover;background-attachment:fixed;opacity:.32}
 .quality::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,rgba(6,13,8,.55) 30%,rgba(6,13,8,.55) 70%,var(--bg) 100%)}
 .quality-big{font-size:clamp(2.4rem,6.2vw,5.4rem);max-width:1000px;margin:0 auto 1.4rem;background:linear-gradient(100deg,#fff 10%,var(--lime) 45%,var(--gold) 70%,#fff 95%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
@@ -538,6 +538,7 @@ details[open] .faq-a{animation:faqIn .6s var(--ease)}
   .feature:nth-child(even){translate:none}
   .faq-a p{padding-right:0}
   .ticker{height:120px}
+  .quality{min-height:56svh;padding:3.5rem 0}
   .to-top{bottom:5.2rem;right:.9rem;width:46px;height:46px}
   .cursor-glow{display:none}
   .footer{padding-bottom:7rem}

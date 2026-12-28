@@ -20,8 +20,8 @@ function xb_home_defaults() {
 		'stat_3_label'       => 'free express shipping',
 
 		'cats_eyebrow'       => 'The menu',
-		'cats_heading'       => 'Every shelf,',
-		'cats_highlight'     => 'one poster wall.',
+		'cats_heading'       => 'Shop',
+		'cats_highlight'     => 'categories.',
 		'cats_text'          => 'Eleven categories deep — budget ounces to psilocybin. Pick a shelf and start browsing.',
 
 		'best_eyebrow'       => 'Best sellers',
